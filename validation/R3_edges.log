@@ -1,0 +1,4 @@
+64 masks and all histograms agree. Quartic T2: 96 tuples, 6 pairs, one graph.
+Every pair fails T3 with valuation 16. Quintic T1: 6719834, T2: 0.
+Exact quartic coefficient comparisons: 128
+Exact quintic coefficient comparisons: 120

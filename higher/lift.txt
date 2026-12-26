@@ -1,0 +1,10 @@
+[0, 8, 6, 16, 15, 12, 13, 7, 4, 2, 10, 5, 14, 9, 11, 3, 1]
+degree 0 central order capped at 18 18
+degree 2 central order capped at 18 4
+degree 5 central order capped at 18 2
+degree 7 central order capped at 18 2
+[0, 3, 7, 4, 5, 16, 8, 14, 2, 1, 15, 10, 13, 6, 11, 9, 12]
+degree 0 central order capped at 18 18
+degree 2 central order capped at 18 4
+degree 5 central order capped at 18 2
+degree 7 central order capped at 18 2

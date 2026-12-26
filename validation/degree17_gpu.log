@@ -1,0 +1,12 @@
+NVIDIA GeForce RTX 3050 Laptop GPU
+CUDA 12.9, Visual Studio 2022, sm_86, -O3 -std=c++17, assertions on.
+The source digests below were verified against the Windows copies.
+dd472ed1e8fb786e1c3d10f850cc5d0561b16e9f14f004e2e4580c417ec54dc7  graphs.cu
+117ef17d3097ab0e8ffdae52c6bddb2dac198303349896da62840b1bc0b0f155  cubic.cu
+d58f5855e3d3e4a126dfe3b526c4591b3186c8ce3166ce24a3b0e74da0fd08ef  quartic.cu
+e81aa4f7c8e79bc60d5e952cbfe783d1e41205cdaf9fa526b7fd3c24dbdc4a00  graphs.dat
+Final progress reports (wall time as reported inside the respective executable)
+through 6435, orbits 141425168, saved 9022268, 24.07 s
+through 9022268 / 9022268 58.3s
+The quartic executable does not log time.
+The complete text outputs are degree17/{graphs,cubic,quartic}.txt.

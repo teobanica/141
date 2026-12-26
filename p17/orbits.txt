@@ -1,0 +1,27 @@
+n0 20 invol 6 double 1
+d 2 phi 1 all 8 zero 4 roots 2 non 100 swap 200
+d 4 phi 2 all 4 zero 0 roots 0 non 200 swap 0
+non 400 swap 400 num 800 den 800 orbits 1 rem 0
+n0 630 invol 22 double 15
+d 2 phi 1 all 48 zero 6 roots 0 non 294 swap 0
+d 3 phi 2 all 18 zero 0 roots 4 non 1764 swap 2352
+d 6 phi 2 all 6 zero 0 roots 0 non 588 swap 0
+non 3528 swap 3528 num 7056 den 3528 orbits 2 rem 0
+n0 3634950 invol 3576 double 33045
+d 2 phi 1 all 3840 zero 330 roots 0 non 39930 swap 0
+d 5 phi 4 all 50 zero 0 roots 6 non 72600 swap 29040
+d 10 phi 4 all 10 zero 0 roots 0 non 14520 swap 0
+non 3763100 swap 423500 num 4186600 den 24200 orbits 173 rem 0
+n0 479163828 invol 43876 double 3071563
+d 2 phi 1 all 46080 zero 3684 roots 120 non 622596 swap 243360
+d 3 phi 2 all 1944 zero 156 roots 46 non 709800 swap 186576
+d 4 phi 2 all 384 zero 12 roots 0 non 133848 swap 0
+d 6 phi 2 all 72 zero 12 roots 6 non 28392 swap 24336
+d 12 phi 4 all 12 zero 0 roots 0 non 24336 swap 0
+non 480684672 swap 7300800 num 487985472 den 48672 orbits 10026 rem 0
+n0 20922813624336 invol 12487504 double 76922108913
+d 2 phi 1 all 10321920 zero 609552 roots 1680 non 176160528 swap 7768320
+d 4 phi 2 all 6144 zero 400 roots 48 non 3782432 swap 443904
+d 8 phi 4 all 128 zero 16 roots 8 non 462400 swap 147968
+d 16 phi 8 all 16 zero 0 roots 0 non 258944 swap 0
+non 20922994292992 swap 3404965632 num 20926399258624 den 147968 orbits 141425168 rem 0

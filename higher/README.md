@@ -1,0 +1,7 @@
+# Simultaneous residues
+
+Run sh check.sh in this directory. This uses Python 3.9 or later and the neighboring flags directory. The count program sums the upper bounds over side assignments. Its weights count possible inputs before higher tests, not actual solutions. The probe recomputes eigenvectors through cubic order in the formal exponential parameter for four regular graphs at 17. It checks all six levels of the second residue formula and the third residue in the degree (5,2) configuration on each graph. These low order tests take place below the ramification index. They do not test the entire 18-digit obstruction or the full space of phases.
+
+The separate lift.py program solves the eigenvector equations of Theorem 10.6 with carries in the actual cyclotomic ring. Its eight deterministic inputs test both orientations to precision 18, the first to precision 36, equality of the normalized eigenvalues modulo pi^18, and the valuation of the norm defect capped at 36. The initial precision 17^10 has pi-adic order 160. Dividing the Gauss sums costs at most 16 digits. Synthetic division of a residual is used only to extract the next digit. No precision is lost cumulatively in the stored coefficients. This script uses no external packages. The listed samples are not an enumeration.
+
+The count 74,994,976 in count.py is the intermediate bound from Corollary 10.8. The independent elimination of (5,2) in Theorem 11.8 gives the final bound 74,994,752 per regular graph.

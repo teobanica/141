@@ -1,0 +1,7 @@
+p 5 all trace histograms 26 normalized diagonals 125
+cubic checks 300
+p 7 all trace histograms 36 normalized diagonals 2401
+cubic checks 300
+p 11 all trace histograms 56 normalized diagonals 6234481
+cubic checks 300
+distinct cubic and inverse cubic permutations 2420

@@ -1,0 +1,13 @@
+All three polynomial identities verified for d = 3
+All three polynomial identities verified for d = 5
+All three polynomial identities verified for d = 7
+All three polynomial identities verified for d = 9
+All three polynomial identities verified for d = 11
+All three polynomial identities verified for d = 13
+d = 3, 480 direct minor comparisons passed.
+d = 5, 480 direct minor comparisons passed.
+d = 7, 480 direct minor comparisons passed.
+d = 9, 480 direct minor comparisons passed.
+d = 11, 480 direct minor comparisons passed.
+d = 13, 480 direct minor comparisons passed.
+Power permutation census reproduced.

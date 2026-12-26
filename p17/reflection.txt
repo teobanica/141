@@ -1,0 +1,40 @@
+p 5 odd 8 eligible 4 representatives 1 diagonals 5
+step 0 20
+step 1 20
+step 2 20
+clifford 20 exotic 0
+p 7 odd 48 eligible 6 representatives 1 diagonals 13
+step 0 78
+step 1 42
+step 2 42
+step 3 42
+clifford 42 exotic 0
+Exotic p=11 sigma 0 1 7 9 5 3 8 6 2 4 10 b 0 1 3 5 9 4 4 9 5 3 1 wt 20
+p 11 odd 3840 eligible 330 representatives 6 diagonals 241
+step 0 79530
+step 1 1330
+step 2 170
+step 3 130
+step 4 130
+step 5 130
+clifford 110 exotic 20
+p 13 odd 46080 eligible 3684 representatives 41 diagonals 1441
+step 0 5308644
+step 1 23472
+step 2 252
+step 3 180
+step 4 156
+step 5 156
+step 6 156
+clifford 156 exotic 0
+p 17 odd 10321920 eligible 609552 representatives 2530 diagonals 80641
+step 0 49154882832
+step 1 10672896
+step 2 624
+step 3 304
+step 4 272
+step 5 272
+step 6 272
+step 7 272
+step 8 272
+clifford 272 exotic 0

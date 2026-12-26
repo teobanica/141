@@ -1,0 +1,80 @@
+All 10,026 stored rows at 13 checked. Weighted total 26,364.
+p=5   affine slopes verified: 625
+p=7   affine slopes verified: 117649
+p=11   affine slopes verified: 320
+p=13   affine slopes verified: 384
+p=17   affine slopes verified: 512
+Running p11 (full)
+newton3_hist passed
+periods passed
+p=11 reps 50
+p=11 reps 100
+p=11 reps 150
+Census passed at 5, 7 and 11.
+Running p17 (full)
+1 1 0 0
+2 105 13 4
+3 4095 201 36
+4 75075 4783 611
+5 675675 39245 3939
+6 2837835 168315 14067
+7 4729725 278033 19898
+8 2027025 119441 7502
+46057 involution representatives, 12487503 permutations, 177451430377 diagonal lists.
+46057 reps, 4123174 groups, 173120 J2 tests, 861860 higher tests
+Orbit counts, reflection and determinant checks passed.
+All 17 interchange survivors verified as Clifford.
+This is a symmetry test. The complete census at 17 remains open.
+Running p13 (full)
+eligible 3071563 reps 10026
+--1000 39
+--1001 26
+--1010 3
+--1011 1
+--1012 2
+--1100 3
+--1101 1
+--1111 4
+--1112 2
+--1211 1
+--1223 1
+--2100 1
+--2101 2
+--2123 1
+--2210 1
+--2232 1
+--2321 1
+--2345 1
+-b1000 481
+-b1001 46
+-b1010 38
+-b1011 6
+-b1100 107
+-b1101 5
+-b1110 8
+-b1111 1
+a-1000 539
+a-1001 47
+a-1010 26
+a-1011 5
+a-1100 81
+a-1101 7
+a-1110 12
+a-1111 3
+ab0000 6593
+ab0001 700
+ab0010 523
+ab0011 73
+ab0012 19
+ab0100 470
+ab0101 50
+ab0110 75
+ab0111 13
+ab0112 1
+ab0121 3
+ab0123 3
+affine count 169
+B5 corank counts and sampled top equations checked
+direct determinant expansion checked for two random phases each of 10026 classes
+10000 leading coefficient identities checked directly against trace powers.
+10026 orbits, 26364 finite order matrices, all Clifford.

@@ -1,0 +1,4 @@
+coverage 21326365 / 21326365
+class 0 orbits 446 weight 220423 tuples 37166845 6056 6 0 0 0 0 0 0
+class 1 orbits 13674 weight 7381264 tuples 63228576 713 0 0 0 0 0 0 0
+class 2 orbits 25263 weight 13724678 tuples 116816112 730 0 0 0 0 0 0 0

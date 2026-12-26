@@ -1,0 +1,11 @@
+p = 5, D = []
+p = 7, D = []
+p = 11, D = [3, 7]
+p = 13, D = []
+p = 17, D = []
+p = 19, D = [7, 13]
+p = 23, D = [3, 5, 9, 15]
+Exponent counts checked for 93 primes from 5 through 499.
+p = 11, distinct permutations: 2420
+  period 4: 220
+  period 44: 2200
